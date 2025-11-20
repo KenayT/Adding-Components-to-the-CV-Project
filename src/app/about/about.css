@@ -1,0 +1,33 @@
+.cv-section {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.cv-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+}
+
+.cv-section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: var(--accent);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.cv-section h2:hover { color: var(--accent-hover); }
+
+.cv-section p {
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.8;
+}

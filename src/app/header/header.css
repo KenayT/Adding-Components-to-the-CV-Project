@@ -1,0 +1,31 @@
+.header {
+  composes: section-card;
+}
+
+.header .name {
+  font-size: 3rem;
+  margin: 0;
+  color: var(--primary);
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.header .name:hover { color: var(--primary-hover); }
+
+.header .role {
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-top: 8px;
+  text-align: center;
+}
+
+.header .contact {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.header .contact-grid {
+  margin-top: 12px;
+  text-align: center;
+}
